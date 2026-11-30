@@ -13,7 +13,7 @@ start_ip,end_ip,country,country_name,continent,continent_name
 1.1.64.0,1.1.127.255,JP,Japan,AS,Asia
 1.1.128.0,1.1.255.255,TH,Thailand,AS,Asia
 1.2.0.0,1.2.2.255,CN,China,AS,Asia
-1.2.3.0,1.2.3.255,UA,Ukraine,EU,Europe
+1.2.3.0,1.2.3.255,AU,Australia,OC,Oceania
 1.2.4.0,1.2.127.255,CN,China,AS,Asia
 1.2.128.0,1.2.255.255,TH,Thailand,AS,Asia
 1.3.0.0,1.3.255.255,CN,China,AS,Asia
@@ -21,39 +21,9 @@ start_ip,end_ip,country,country_name,continent,continent_name
 1.4.1.0,1.4.127.255,CN,China,AS,Asia
 1.4.128.0,1.4.255.255,TH,Thailand,AS,Asia
 1.5.0.0,1.5.255.255,JP,Japan,AS,Asia
-1.6.0.0,1.6.2.0,IN,India,AS,Asia
-1.6.2.1,1.6.2.1,ZA,South Africa,AF,Africa
-1.6.2.2,1.7.4.0,IN,India,AS,Asia
-1.7.4.1,1.7.4.1,ZA,South Africa,AF,Africa
-1.7.4.2,1.7.168.172,IN,India,AS,Asia
-1.7.168.173,1.7.168.174,SG,Singapore,AS,Asia
-1.7.168.175,1.7.224.255,IN,India,AS,Asia
-1.7.225.0,1.7.225.255,US,United States,NA,North America
-1.7.226.0,1.7.255.255,IN,India,AS,Asia
+1.6.0.0,1.7.255.255,IN,India,AS,Asia
 1.8.0.0,1.8.255.255,CN,China,AS,Asia
-1.9.0.0,1.9.71.8,MY,Malaysia,AS,Asia
-1.9.71.9,1.9.71.12,HK,Hong Kong,AS,Asia
-1.9.71.13,1.9.71.13,MY,Malaysia,AS,Asia
-1.9.71.14,1.9.71.14,HK,Hong Kong,AS,Asia
-1.9.71.15,1.9.241.36,MY,Malaysia,AS,Asia
-1.9.241.37,1.9.241.37,HK,Hong Kong,AS,Asia
-1.9.241.38,1.9.241.93,MY,Malaysia,AS,Asia
-1.9.241.94,1.9.241.94,HK,Hong Kong,AS,Asia
-1.9.241.95,1.9.241.225,MY,Malaysia,AS,Asia
-1.9.241.226,1.9.241.226,ID,Indonesia,AS,Asia
-1.9.241.227,1.9.241.229,MY,Malaysia,AS,Asia
-1.9.241.230,1.9.241.230,RE,Reunion,AF,Africa
-1.9.241.231,1.9.244.12,MY,Malaysia,AS,Asia
-1.9.244.13,1.9.244.13,HK,Hong Kong,AS,Asia
-1.9.244.14,1.9.244.47,MY,Malaysia,AS,Asia
-1.9.244.48,1.9.244.51,HK,Hong Kong,AS,Asia
-1.9.244.52,1.9.244.89,MY,Malaysia,AS,Asia
-1.9.244.90,1.9.244.90,RE,Reunion,AF,Africa
-1.9.244.91,1.9.244.144,MY,Malaysia,AS,Asia
-1.9.244.145,1.9.244.146,TH,Thailand,AS,Asia
-1.9.244.147,1.9.253.37,MY,Malaysia,AS,Asia
-1.9.253.38,1.9.253.38,PK,Pakistan,AS,Asia
-1.9.253.39,1.9.255.255,MY,Malaysia,AS,Asia
+1.9.0.0,1.9.255.255,MY,Malaysia,AS,Asia
 1.10.0.0,1.10.9.255,CN,China,AS,Asia
 1.10.10.0,1.10.10.255,IN,India,AS,Asia
 1.10.11.0,1.10.127.255,CN,China,AS,Asia
@@ -77,25 +47,55 @@ start_ip,end_ip,country,country_name,continent,continent_name
 1.32.205.0,1.32.205.255,HK,Hong Kong,AS,Asia
 1.32.206.0,1.32.207.255,SG,Singapore,AS,Asia
 1.32.208.0,1.32.215.255,TW,Taiwan,AS,Asia
-1.32.216.0,1.32.217.3,HK,Hong Kong,AS,Asia
-1.32.217.4,1.32.217.143,KR,South Korea,AS,Asia
-1.32.217.144,1.32.217.147,HK,Hong Kong,AS,Asia
-1.32.217.148,1.32.217.151,KR,South Korea,AS,Asia
-1.32.217.152,1.32.217.155,HK,Hong Kong,AS,Asia
-1.32.217.156,1.32.217.255,KR,South Korea,AS,Asia
+1.32.216.0,1.32.216.255,HK,Hong Kong,AS,Asia
+1.32.217.0,1.32.217.255,KR,South Korea,AS,Asia
 1.32.218.0,1.32.219.255,HK,Hong Kong,AS,Asia
 1.32.220.0,1.32.220.255,TW,Taiwan,AS,Asia
 1.32.221.0,1.32.222.255,HK,Hong Kong,AS,Asia
-1.32.223.0,1.32.224.255,JP,Japan,AS,Asia
-1.32.225.0,1.32.225.255,HK,Hong Kong,AS,Asia
-1.32.226.0,1.32.227.255,JP,Japan,AS,Asia
-1.32.228.0,1.32.229.255,HK,Hong Kong,AS,Asia
-1.32.230.0,1.32.231.255,JP,Japan,AS,Asia
+1.32.223.0,1.32.223.255,JP,Japan,AS,Asia
+1.32.224.0,1.32.225.255,HK,Hong Kong,AS,Asia
+1.32.226.0,1.32.226.255,JP,Japan,AS,Asia
+1.32.227.0,1.32.231.255,HK,Hong Kong,AS,Asia
 1.32.232.0,1.32.232.255,TW,Taiwan,AS,Asia
-1.32.233.0,1.32.233.255,US,United States,NA,North America
+1.32.233.0,1.32.233.255,HK,Hong Kong,AS,Asia
 1.32.234.0,1.32.235.255,TW,Taiwan,AS,Asia
 1.32.236.0,1.32.236.255,HK,Hong Kong,AS,Asia
 1.32.237.0,1.32.237.255,JP,Japan,AS,Asia
-1.32.238.0,1.32.239.255,US,United States,NA,North America
+1.32.238.0,1.32.238.255,HK,Hong Kong,AS,Asia
+1.32.239.0,1.32.239.255,US,United States,NA,North America
 1.32.240.0,1.32.240.255,SG,Singapore,AS,Asia
 1.32.241.0,1.32.243.255,HK,Hong Kong,AS,Asia
+1.32.244.0,1.32.245.255,TW,Taiwan,AS,Asia
+1.32.246.0,1.32.255.255,HK,Hong Kong,AS,Asia
+1.33.0.0,1.33.255.255,JP,Japan,AS,Asia
+1.34.0.0,1.35.255.255,TW,Taiwan,AS,Asia
+1.36.0.0,1.36.255.255,HK,Hong Kong,AS,Asia
+1.37.0.0,1.37.27.36,PH,Philippines,AS,Asia
+1.37.27.37,1.37.27.37,US,United States,NA,North America
+1.37.27.38,1.37.27.38,PH,Philippines,AS,Asia
+1.37.27.39,1.37.27.39,US,United States,NA,North America
+1.37.27.40,1.37.27.46,PH,Philippines,AS,Asia
+1.37.27.47,1.37.27.47,JP,Japan,AS,Asia
+1.37.27.48,1.37.34.185,PH,Philippines,AS,Asia
+1.37.34.186,1.37.34.187,JP,Japan,AS,Asia
+1.37.34.188,1.37.35.71,PH,Philippines,AS,Asia
+1.37.35.72,1.37.35.75,JP,Japan,AS,Asia
+1.37.35.76,1.37.255.255,PH,Philippines,AS,Asia
+1.38.0.0,1.39.255.255,IN,India,AS,Asia
+1.40.0.0,1.44.255.255,AU,Australia,OC,Oceania
+1.45.0.0,1.45.255.255,CN,China,AS,Asia
+1.46.0.0,1.47.255.255,TH,Thailand,AS,Asia
+1.48.0.0,1.51.255.255,CN,China,AS,Asia
+1.52.0.0,1.55.255.255,VN,Vietnam,AS,Asia
+1.56.0.0,1.63.255.255,CN,China,AS,Asia
+1.64.0.0,1.65.255.255,HK,Hong Kong,AS,Asia
+1.66.0.0,1.67.255.255,JP,Japan,AS,Asia
+1.68.0.0,1.71.255.255,CN,China,AS,Asia
+1.72.0.0,1.79.255.255,JP,Japan,AS,Asia
+1.80.0.0,1.95.255.255,CN,China,AS,Asia
+1.96.0.0,1.111.255.255,KR,South Korea,AS,Asia
+1.112.0.0,1.115.255.255,JP,Japan,AS,Asia
+1.116.0.0,1.117.255.255,CN,China,AS,Asia
+1.118.0.0,1.118.31.255,HK,Hong Kong,AS,Asia
+1.118.32.0,1.118.63.255,NL,The Netherlands,EU,Europe
+1.118.64.0,1.118.95.255,SG,Singapore,AS,Asia
