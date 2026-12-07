@@ -1,26 +1,25 @@
-{"start_ip": "1.5.7.0", "end_ip": "1.5.7.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.19.0", "end_ip": "1.5.19.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.48.0", "end_ip": "1.5.48.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.51.0", "end_ip": "1.5.51.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.76.0", "end_ip": "1.5.76.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.86.0", "end_ip": "1.5.86.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.88.0", "end_ip": "1.5.88.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
+{"start_ip": "1.5.109.0", "end_ip": "1.5.109.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.122.0", "end_ip": "1.5.123.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
-{"start_ip": "1.5.150.0", "end_ip": "1.5.150.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
-{"start_ip": "1.5.152.0", "end_ip": "1.5.152.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
+{"start_ip": "1.5.150.0", "end_ip": "1.5.152.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.161.0", "end_ip": "1.5.161.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.183.0", "end_ip": "1.5.183.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.207.0", "end_ip": "1.5.208.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.210.0", "end_ip": "1.5.210.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.213.0", "end_ip": "1.5.213.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
-{"start_ip": "1.5.220.0", "end_ip": "1.5.220.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
 {"start_ip": "1.5.233.0", "end_ip": "1.5.234.255", "join_key": "1.5.0.0", "name": "SoftBank", "country": "JP", "mcc": "440", "mnc": "20"}
+{"start_ip": "1.9.14.0", "end_ip": "1.9.14.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.40.0", "end_ip": "1.9.40.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.48.0", "end_ip": "1.9.49.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.55.0", "end_ip": "1.9.55.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
-{"start_ip": "1.9.66.0", "end_ip": "1.9.66.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
+{"start_ip": "1.9.66.0", "end_ip": "1.9.67.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.70.0", "end_ip": "1.9.70.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
-{"start_ip": "1.9.72.0", "end_ip": "1.9.73.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
+{"start_ip": "1.9.72.0", "end_ip": "1.9.72.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.79.0", "end_ip": "1.9.79.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.81.0", "end_ip": "1.9.81.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.86.0", "end_ip": "1.9.86.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
@@ -30,15 +29,13 @@
 {"start_ip": "1.9.98.0", "end_ip": "1.9.98.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.103.0", "end_ip": "1.9.104.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.113.0", "end_ip": "1.9.113.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
-{"start_ip": "1.9.122.0", "end_ip": "1.9.122.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.132.0", "end_ip": "1.9.132.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.135.0", "end_ip": "1.9.135.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.137.0", "end_ip": "1.9.137.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.144.0", "end_ip": "1.9.144.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
+{"start_ip": "1.9.161.0", "end_ip": "1.9.161.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.164.0", "end_ip": "1.9.166.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.171.0", "end_ip": "1.9.171.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
-{"start_ip": "1.9.177.0", "end_ip": "1.9.177.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
-{"start_ip": "1.9.198.0", "end_ip": "1.9.198.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.201.0", "end_ip": "1.9.202.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.209.0", "end_ip": "1.9.209.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.213.0", "end_ip": "1.9.213.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
@@ -46,14 +43,13 @@
 {"start_ip": "1.9.236.0", "end_ip": "1.9.236.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.9.242.0", "end_ip": "1.9.243.255", "join_key": "1.9.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.32.4.0", "end_ip": "1.32.4.255", "join_key": "1.32.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
-{"start_ip": "1.32.29.0", "end_ip": "1.32.29.255", "join_key": "1.32.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
-{"start_ip": "1.32.32.0", "end_ip": "1.32.33.255", "join_key": "1.32.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
+{"start_ip": "1.32.33.0", "end_ip": "1.32.33.255", "join_key": "1.32.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.32.47.0", "end_ip": "1.32.47.255", "join_key": "1.32.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.32.57.0", "end_ip": "1.32.57.255", "join_key": "1.32.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.32.64.0", "end_ip": "1.32.65.255", "join_key": "1.32.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.32.96.0", "end_ip": "1.32.97.255", "join_key": "1.32.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.32.111.0", "end_ip": "1.32.111.255", "join_key": "1.32.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
-{"start_ip": "1.32.123.0", "end_ip": "1.32.123.255", "join_key": "1.32.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
+{"start_ip": "1.32.123.0", "end_ip": "1.32.124.255", "join_key": "1.32.0.0", "name": "unifi", "country": "MY", "mcc": "502", "mnc": "153"}
 {"start_ip": "1.37.0.0", "end_ip": "1.37.0.255", "join_key": "1.37.0.0", "name": "Globe", "country": "PH", "mcc": "515", "mnc": "02"}
 {"start_ip": "1.37.80.0", "end_ip": "1.37.84.255", "join_key": "1.37.0.0", "name": "Globe", "country": "PH", "mcc": "515", "mnc": "02"}
 {"start_ip": "1.37.86.0", "end_ip": "1.37.89.255", "join_key": "1.37.0.0", "name": "Globe", "country": "PH", "mcc": "515", "mnc": "02"}
@@ -61,7 +57,7 @@
 {"start_ip": "1.38.0.0", "end_ip": "1.38.14.255", "join_key": "1.38.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.38.16.0", "end_ip": "1.38.81.255", "join_key": "1.38.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.38.83.0", "end_ip": "1.38.85.255", "join_key": "1.38.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
-{"start_ip": "1.38.87.0", "end_ip": "1.38.87.255", "join_key": "1.38.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
+{"start_ip": "1.38.87.0", "end_ip": "1.38.88.255", "join_key": "1.38.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.38.90.0", "end_ip": "1.38.167.255", "join_key": "1.38.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.38.179.0", "end_ip": "1.38.179.255", "join_key": "1.38.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.38.183.0", "end_ip": "1.38.183.255", "join_key": "1.38.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
@@ -74,14 +70,14 @@
 {"start_ip": "1.38.244.0", "end_ip": "1.38.247.255", "join_key": "1.38.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.39.0.0", "end_ip": "1.39.3.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.39.6.0", "end_ip": "1.39.6.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
-{"start_ip": "1.39.8.0", "end_ip": "1.39.11.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
-{"start_ip": "1.39.16.0", "end_ip": "1.39.19.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
+{"start_ip": "1.39.8.0", "end_ip": "1.39.19.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.39.21.0", "end_ip": "1.39.26.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.39.28.0", "end_ip": "1.39.71.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.39.75.0", "end_ip": "1.39.79.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.39.83.0", "end_ip": "1.39.84.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.39.86.0", "end_ip": "1.39.86.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
-{"start_ip": "1.39.88.0", "end_ip": "1.39.118.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
+{"start_ip": "1.39.88.0", "end_ip": "1.39.88.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
+{"start_ip": "1.39.92.0", "end_ip": "1.39.118.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.39.120.0", "end_ip": "1.39.128.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.39.144.0", "end_ip": "1.39.159.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.39.163.0", "end_ip": "1.39.163.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
@@ -98,3 +94,7 @@
 {"start_ip": "1.39.228.0", "end_ip": "1.39.230.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.39.232.0", "end_ip": "1.39.234.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
 {"start_ip": "1.39.238.0", "end_ip": "1.39.240.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
+{"start_ip": "1.39.242.0", "end_ip": "1.39.242.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
+{"start_ip": "1.39.244.0", "end_ip": "1.39.246.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
+{"start_ip": "1.39.248.0", "end_ip": "1.39.248.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
+{"start_ip": "1.39.250.0", "end_ip": "1.39.252.255", "join_key": "1.39.0.0", "name": "Vi India", "country": "IN", "mcc": "404", "mnc": "05"}
