@@ -1,4 +1,5 @@
 ip,bssid,ssid,category,name,brand,city,region,country_code,latitude,longitude
+1.0.99.227,"90:96:f3:88:92:d0,74:03:bd:95:34:a4",bokoro-com,hotel,Bokoro,,Matsuzaki,Tottori,JP,35.4774,133.8851
 1.0.128.160,88:dc:96:67:c6:ce,@police-training-WiFi,university,Training center of provincial police region 9,,Yala,Yala,TH,6.5335,101.2815
 1.0.138.94,"1c:3b:f3:25:e9:6c,54:16:51:c6:f2:d5,54:16:51:c6:f3:65,54:16:51:c6:f3:59,56:16:51:86:f2:d5,56:16:51:86:f3:59,56:16:51:86:f3:65",Nakoonyai4,community_center,อบต.นาคูณใหญ่,,Na Wa,Nakhon Phanom,TH,17.5114,104.1364
 1.0.141.16,"e4:be:ed:a6:7b:75,dc:f8:b9:fd:cc:67",DAPPER (5G),retail,DAPPER,,Pattaya,Chon Buri,TH,12.908,100.8955
@@ -21,16 +22,17 @@ ip,bssid,ssid,category,name,brand,city,region,country_code,latitude,longitude
 1.0.157.54,"ac:84:c6:f4:ab:5e,dc:f8:b9:f9:1f:4d,1e:e8:29:fe:59:3a",Erawan Hotel  3.2,hotel,Erawan Phang-Nga Hotel,,Thai Mueang,Phang Nga,TH,8.2749,98.3035
 1.0.157.67,"dc:f8:b9:d9:06:c3,30:99:35:d8:ae:dc,b0:be:76:99:b1:65,00:27:22:82:1b:ba",sasitararesidence_Lobby_5G,hotel,Sasitara Residence,,Ko Samui,Surat Thani,TH,9.5449,100.0732
 1.0.159.83,"28:de:a8:eb:58:28,e4:be:ed:ab:8d:71",Tarn_restaurant,restaurant,Tarn Restaurant,,Ban Khao Lak,Phang Nga,TH,8.6859,98.2524
-1.0.160.3,"10:82:3d:47:8d:5c,a4:c6:4f:95:15:bc,28:41:c6:4c:30:cc,cc:32:e5:9d:30:db",Magical WiFi,hotel,Magical Mountain View Resort,,Phanom,Surat Thani,TH,8.9018,98.6251
+1.0.160.3,"10:82:3d:47:8d:5c,a4:c6:4f:95:15:bc,28:41:c6:4c:30:cc,cc:32:e5:9d:30:db",Magical Staff,hotel,Magical Mountain View Resort,,Phanom,Surat Thani,TH,8.9018,98.6251
 1.0.160.153,"d4:b7:09:d8:d9:6a,14:4d:67:1d:19:ec,dc:f8:b9:f9:73:f5,28:ff:3e:d7:22:33",ME CHALONG2.4G,retail,BnB Home Phuket Chalong,,Phuket,Phuket,TH,7.8487,98.3505
 1.0.162.25,54:ec:2f:08:c0:b8,Free WiFi By Lomprayah,restaurant,Lomprayah,,Ko Samui,Surat Thani,TH,9.5838,99.9837
 1.0.163.80,"c0:9f:e1:aa:bd:2b,24:2f:d0:de:ef:4b,24:2f:d0:de:ef:4a,18:e8:29:5a:a9:78",WIFI Guest - Kan Eang Restaurant,restaurant,Kan Eang,,Phuket,Phuket,TH,7.8199,98.3444
 1.0.163.176,"ac:15:a2:88:bd:a5,28:ff:3e:c8:72:ca",junglevillage1,hotel,Jungle Village Bungalows,,Ao Nang,Krabi,TH,8.0473,98.8392
 1.0.164.12,"8c:86:dd:35:96:b7,d8:b3:70:cd:15:ba,cc:ba:bd:da:fa:21,10:5a:95:c2:ca:eb,10:5a:95:c2:cc:a2,10:5a:95:c2:d7:34,56:3d:d1:6a:18:8e,56:3d:d1:6a:2a:94,6c:4c:bc:53:ac:4e,6c:4c:bc:53:ac:4f,6c:4c:bc:53:ac:9c,6c:4c:bc:53:ac:9d,6c:4c:bc:53:af:e1,6c:4c:bc:53:b0:30,6c:4c:bc:53:b0:d6,6c:4c:bc:53:b0:d7,8c:86:dd:35:91:24,8c:86:dd:35:91:25,10:5a:95:c2:ca:ea,10:5a:95:c2:cc:a3,10:5a:95:c2:d7:35,56:3d:d1:6a:18:8f,56:3d:d1:6a:2a:95,b8:69:f4:22:61:fd,b8:69:f4:22:62:f6,64:d1:54:fe:d4:e9,7a:83:c2:cb:28:9f,7a:83:c2:cb:2a:f3,cc:2d:e0:b5:0b:0b,d8:b3:70:ce:15:ba",Tubkaak,hotel,The Tubkaak Krabi Boutique Resort,,Ban Ao Nang,Krabi,TH,8.0914,98.7477
+1.0.166.76,,LA PIZZERIA,restaurant,La Pizzeria da Claudio,,Koh Tao,Surat Thani,TH,10.0989,99.8302
 1.0.166.111,"88:dc:96:4a:db:ed,88:dc:96:67:3b:f3,c4:b2:5b:fc:89:97,88:dc:96:67:3c:0e,88:dc:96:67:3c:0f",Skymoon Resort,hotel,Skymoon,,Ban Tai,Surat Thani,TH,9.6726,100.0686
 1.0.169.66,"2a:d0:f5:23:08:32,2a:d0:f5:23:06:fe,2a:d0:f5:23:11:42,2a:d0:f5:a3:11:42,d6:31:27:af:83:e8,2a:d0:f5:23:12:4e,14:4d:67:25:09:c0",HINTOK-WIFI,hotel,Hintok River Camp @ Kanchanaburi,,Ban Wang Khun Knachen,Kanchanaburi,TH,14.3535,98.9296
 1.0.169.70,"2a:d0:f5:23:12:4e,d6:31:27:2f:83:e8,28:d0:f5:5a:06:0c,28:d0:f5:e3:12:4e,2a:d0:f5:a3:08:32,2a:d0:f5:23:06:fe",HINTOK-WIFI,hotel,Hintok River Camp @ Kanchanaburi,,Ban Wang Khun Knachen,Kanchanaburi,TH,14.3535,98.9296
-1.0.169.132,"64:cb:e9:73:e4:46,c0:b8:e6:d7:35:01,9e:2b:a6:10:c0:8c,9e:2b:a6:90:c3:24,c6:70:ab:12:4a:c6,c4:70:ab:a2:41:d2,14:4d:67:1a:35:fc",WismaOffice,bar,Terra Bar&Cafe,,Ratchaburi,Ratchaburi,TH,13.5381,99.8139
+1.0.169.132,"64:cb:e9:73:e4:46,c0:b8:e6:d7:35:01,c4:70:ab:a2:49:9e,9e:2b:a6:10:c0:8c,9e:2b:a6:90:c3:24,c6:70:ab:12:4a:c6,c4:70:ab:a2:41:d2,14:4d:67:1a:35:fc",WismaOffice,bar,Terra Bar&Cafe,,Ratchaburi,Ratchaburi,TH,13.5381,99.8139
 1.0.170.22,"88:dc:96:0d:fd:22,88:dc:96:73:28:07",Toyota Free Wifi,car_dealer,Toyota,Toyota,Ang Thong,Ang Thong,TH,14.5785,100.4872
 1.0.170.132,"ee:b9:70:80:f1:fb,c6:70:ab:8b:cb:b5",@TheScene FL3,hotel,The Scene สุพรรณบุรี,,Suphan Buri,Suphan Buri,TH,14.4748,100.1097
 1.0.171.194,"74:da:38:d2:b4:39,34:3a:20:a5:90:73,34:3a:20:a5:14:33,34:3a:20:a5:90:63,34:3a:20:a4:fe:c3",HTVST_GUEST,business_services,Torrecid Thailand,,Wang Noi,Phra Nakhon Si Ayutthaya,TH,14.1978,100.6405
@@ -43,9 +45,9 @@ ip,bssid,ssid,category,name,brand,city,region,country_code,latitude,longitude
 1.0.175.214,"50:d4:f7:69:4b:42,0c:80:63:3e:9b:19",Atom Hotel,hotel,Atom Phuket Hotel,,Ban Mai Khao,Phuket,TH,8.0952,98.307
 1.0.202.44,98:00:6a:6e:0a:cc,Srtuet_2.4G,business_services,คลังสินค้าเลย์ สุราษฎร์ธานี,,Surat Thani,Surat Thani,TH,9.1215,99.2981
 1.0.202.187,"88:dc:96:39:d6:32,54:b8:0a:11:b7:d0,88:dc:96:39:d6:30",TheRoom-WiFi5,hotel,The Room Hotel & Service Apartment,,Trang,Trang,TH,7.5448,99.6116
-1.0.203.39,"72:85:c4:8e:4d:cf,72:85:c4:fe:35:73,72:85:c4:8e:54:8f,20:e8:82:c4:a1:5a,72:85:c4:86:58:aa",Tann staff,restaurant,Tann Terrace Phuket,,Phuket,Phuket,TH,7.8301,98.2949
-1.0.203.154,"7e:8a:20:8b:27:dc,88:d2:74:ca:a2:b0",Vista Lounge,travel_lounge,V.I.P Lounge,,Ban Mai Khao,Phuket,TH,8.1069,98.3056
-1.0.203.204,,NEW ANONA BEACHFRONT,coffee_shop,Coco Copper Bistro & Beach Bar,CoCo都可,Kathu,Phuket,TH,7.8893,98.2927
+1.0.203.39,"72:85:c4:8e:4d:cf,72:85:c4:fe:35:73,72:85:c4:8e:54:8f,20:e8:82:c4:a1:5a,72:85:c4:86:58:aa",Tann Terrace Staff@FoodStory,restaurant,Tann Terrace Phuket,,Phuket,Phuket,TH,7.8301,98.2949
+1.0.203.154,"7e:8a:20:8b:27:dc,ec:b9:31:01:c0:3b,88:d2:74:ca:a2:b0",Vista Lounge,travel_lounge,V.I.P Lounge,,Ban Mai Khao,Phuket,TH,8.1069,98.3056
+1.0.203.204,,NEW ANONA BEACHFRONT,restaurant,lets wok ramen,,Kathu,Phuket,TH,7.8893,98.2928
 1.0.203.221,"78:44:76:9e:e4:a0,74:83:c2:37:14:6a,74:83:c2:37:29:e7,0c:37:47:98:69:0c,e2:5d:54:81:33:ff,74:83:c2:38:29:ec,10:5f:02:7f:6d:8c,f0:9f:c2:f8:a1:6f,80:2a:a8:88:00:50,f0:9f:c2:f7:e8:31,f0:9f:c2:f7:ec:92",PEARL HOTEL,hotel,Pearl Hotel Phuket,,Phuket,Phuket,TH,7.8821,98.3922
 1.0.214.101,"78:32:1b:c8:7b:cf,ec:ad:e0:a9:16:58",@YALA CITY Free WiFi,public_space,,,,,,,
 1.0.214.234,,@YALA CITY Free WiFi,public_space,,,,,,,
@@ -75,7 +77,7 @@ ip,bssid,ssid,category,name,brand,city,region,country_code,latitude,longitude
 1.1.140.141,,@YALA CITY Free WiFi,public_space,,,,,,,
 1.1.140.186,"14:4d:67:bf:ba:c0,ec:b9:70:5c:27:d0",Csi010,university,Training center of provincial police region 9,,Yala,Yala,TH,6.5335,101.2815
 1.1.140.247,,@YALA CITY Free WiFi,public_space,,,,,,,
-1.1.149.103,a4:b2:39:53:42:6f,Staff,business_services,หอจดหมายเหตุเฉลิมพระเกียรติจังหวัดยะลา,,Yala,Yala,TH,6.5477,101.2829
+1.1.149.103,"a4:b2:39:57:fe:ef,a4:b2:39:53:42:6f",Staff,business_services,หอจดหมายเหตุเฉลิมพระเกียรติจังหวัดยะลา,,Yala,Yala,TH,6.5477,101.2829
 1.1.149.104,"a4:b2:39:53:87:af,a4:b2:39:57:fe:ef,a4:b2:39:57:e0:80,04:5f:b9:fe:bf:c0,a4:b2:39:57:e6:0f,a4:b2:39:57:fe:e0",Staff,business_services,หอจดหมายเหตุเฉลิมพระเกียรติจังหวัดยะลา,,Yala,Yala,TH,6.5477,101.2829
 1.1.149.106,"a4:b2:39:53:87:af,a4:b2:39:53:48:2f,a4:b2:39:57:e3:8f",Staff,business_services,หอจดหมายเหตุเฉลิมพระเกียรติจังหวัดยะลา,,Yala,Yala,TH,6.5477,101.2829
 1.1.152.38,"74:da:38:db:6b:28,50:d4:f7:68:ff:f1",Aumpai Luxury A6,hotel,Aumpai Luxury,,Ko Samui,Surat Thani,TH,9.4675,100.0444
@@ -89,13 +91,11 @@ ip,bssid,ssid,category,name,brand,city,region,country_code,latitude,longitude
 1.1.161.142,14:4d:67:a9:c5:30,CAFFA 5G,coffee_shop,caffa roasting house,,Wiang Kaen,Chiang Rai,TH,20.1151,100.5227
 1.1.164.32,"08:f6:06:86:25:dc,80:26:89:5a:7c:a2,14:4d:67:c1:74:ec,c8:5a:9f:c1:e3:2b",TOT_IP  Phone.,university,วิทยาลัยพายัพเทคโนโลยีและบริหารธุรกิจ,,San Sai,Chiang Mai,TH,18.8523,99.0101
 1.1.168.71,28:ff:3e:d7:1c:58,Ve love Caltex_5G,convenience_store,Caltex,Caltex,Chiang Mai,Chiang Mai,TH,18.7657,99.006
+1.1.170.69,34:b3:54:11:13:54,NT-goldenbell_2.4G,hotel,Goldenbell Hotel Chiangmai,,Chiang Mai,Chiang Mai,TH,18.7801,98.9889
 1.1.171.16,"c0:94:ad:3f:4c:86,74:da:38:b6:c1:4a",TOYOTASURE1_5G,car_dealer,Toyota Sure,Toyota,Chiang Mai,Chiang Mai,TH,18.773,98.9766
 1.1.172.189,"e4:ca:12:ea:7f:ff,88:5d:fb:ee:5e:e4",ALAWAA_5G,coffee_shop,Alawaa cafe,,Mae Hong Son,Mae Hong Son,TH,19.2999,97.964
 1.1.175.54,28:ff:3e:de:ad:db,Rai Na Tree 2.4G,restaurant,Rai Na Tree,,Thoeng,Chiang Rai,TH,19.6923,100.1549
-1.1.176.150,"24:2f:d0:a2:7a:2b,28:87:ba:14:20:40,28:87:ba:14:20:41,40:ed:00:1e:d5:cc,40:ed:00:1e:d5:cd,50:91:e3:81:e3:81,50:91:e3:81:ef:a5,40:ed:00:1e:d5:d1",K-car group,car_dealer,BYD,BYD,Bangkok,Bangkok,TH,13.6897,100.511
+1.1.176.150,"24:2f:d0:a2:7a:2b,28:87:ba:14:20:40,28:87:ba:14:20:41,40:ed:00:1e:d5:cc,40:ed:00:1e:d5:cd,50:91:e3:81:e3:81,50:91:e3:81:ef:a5,40:ed:00:1e:d5:d1",BYD_ Employee,car_dealer,BYD,BYD,Bangkok,Bangkok,TH,13.6897,100.511
 1.1.176.232,00:31:92:e7:b8:af,TG_SS 5G,travel_agency,Avenue Inter Travel Group,,Bangkok,Bangkok,TH,13.7291,100.5292
+1.1.178.47,,@Asset World Corporation,retail,Soft World,,Bangkok,Bangkok,TH,13.7509,100.5375
 1.1.178.144,"8c:7a:15:8c:8d:f1,8c:7a:15:8c:9f:20,8c:7a:15:8c:5a:11",TOC-AP,retail,HW Partners,,Bangkok,Bangkok,TH,13.7401,100.5548
-1.1.178.171,"6c:d1:e5:d7:a1:63,6c:d1:e5:d8:05:82,20:53:83:13:0b:62",SKB-TEMP,real_estate,สกบ,,Bangkok,Bangkok,TH,13.782,100.5288
-1.1.179.65,18:e8:29:ea:d6:72,COOPSWU,university,SWU JP,,Bangkok,Bangkok,TH,13.745,100.5654
-1.1.179.233,"80:8d:b7:ed:b2:90,80:8d:b7:ed:b2:80,80:8d:b7:ed:af:f0",BTV-BYOD,retail,บริษัท บุญถาวรเซรามิค จำกัด,,Bangkok,Bangkok,TH,13.7944,100.5752
-1.1.180.107,90:3a:72:0c:ae:3c,SAT PAVILION,stadium,Chang International Circuit,,Ban Bua,Buriram,TH,14.961,103.0838
